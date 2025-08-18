@@ -100,4 +100,54 @@ export default [
         patrono: "dragão",
         especialidade: "assasina em serie e especialista em todos tipos de arma",
     },
+    {
+        id: 11,
+        nome: "Zuleika Trovão",
+        casa: "Corvinal",
+        ano: 6,
+        varinha: "Pena de fênix com cabo de raio petrificado",
+        mascote: "Coruja ninja",
+        patrono: "Pantera negra",
+        especialidade: "Hackear redes mágicas secretas"
+    },
+    {
+        id: 12,
+        nome: "Tonho da Lua",
+        casa: "Lufa-Lufa",
+        ano: 5,
+        varinha: "Galho de goiabeira com essência de mel",
+        mascote: "Galinha filosófica",
+        patrono: "Tamanduá-bandeira",
+        especialidade: "Falar com objetos inanimados (e eles respondem)"
+    },
+    {
+        id: 13,
+        nome: "Mirabel Sangrenta",
+        casa: "Sonserina",
+        ano: 9,
+        varinha: "Espinho de dragão negro",
+        mascote: "Corvo albino",
+        patrono: "Serpente alada",
+        especialidade: "Necromancia e manipulação de sombras"
+    },
+    {
+        id: 14,
+        nome: "Jubileu",
+        casa: "Grifinória",
+        ano: 7,
+        varinha: "Madeira de baobá com dente de leão encantado",
+        mascote: "Burro de carga mágico",
+        patrono: "Hipopótamo",
+        especialidade: "Criar feitiços inúteis, porém hilários"
+    },
+    {
+        id: 15,
+        nome: "Catarina Pixel",
+        casa: "Corvinal",
+        ano: 8,
+        varinha: "Chip de computador fundido com cristal lunar",
+        mascote: "Gato digital (projetado em holograma)",
+        patrono: "Falcão-cibernético",
+        especialidade: "Programar inteligências artificiais mágicas"
+    }
 ];

@@ -39,6 +39,20 @@ app.get("/bruxos", (req, res) => {
     res.json(bruxos);
 });
 
+app.get("/bruxos/:id", (req, res) =>{
+  let id = req.params.id;
+  id = parseInt(id)
+  const Bruxo = bruxos.find(b => b.id === id);
+
+  if(Bruxo) {
+      res.status(200).json(Bruxo);
+  } else {
+    res.status(400).json({
+      mensagem:"bruxo não encontrado"
+    });
+  }
+});
+
 app.listen(serverPort, () => {
     console.log(`🧙‍♂️ API dos Bruxos está no ar em http://localhost:${serverPort} !`);
 });
