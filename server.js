@@ -1,8 +1,9 @@
 import express from "express";
-import bruxos from "./src/data/bruxos.js";
+import dados from "./src/data/dados.js";
 
 const app = express();
 const serverPort = 3000;
+const {bruxos, varinhas, animais, pocoes} = dados;
 
 app.get("/", (req,res) => {
     res.send(`<div style="
@@ -53,7 +54,7 @@ app.get("/bruxos/:id", (req, res) =>{
   }
 });
 
-app.get("/bruxos/nome/:nome", (req, res) => {
+app.get("/dados/nome/:nome", (req, res) => {
   let nome = req.params.nome.toLowerCase();
 
   const bruxosEncontrados = bruxos.filter(b => 
@@ -83,6 +84,57 @@ app.get("/bruxos/casa/:casa", (req, res) => {
   }
 });
 
+app.get("/varinhas", (req,res) => {
+  res.status(200).json(varinhas);
+});
+
+app.get("/varinhas/id/:id", (req, res) => {
+  let id = req.params.id;
+  id = parseInt (id);
+  const varinha = varinhas.find(v => v.id === id);
+  if (varinha) {
+    res.status(200).json(varinha);
+  } else {
+    res.status(404).json({
+      "error": "varinha não encontrada com esse id"
+    });
+  };
+});
+
+app.get("/animais", (req,res) => {
+  res.status(200).json(animais);
+});
+
+app.get("/animais/id/:id", (req, res) => {
+  let id = req.params.id;
+  id = parseInt (id);
+  const animais1 = animais.find(a => a.id === id);
+  if (animais1) {
+    res.status(200).json(animais1);
+  } else {
+    res.status(404).json({
+      "error": "animais não encontrada com esse id"
+    });
+  };
+});
+
+app.get("/pocoes", (req,res) => {
+  res.status(200).json(pocoes);
+});
+
+app.get("/pocoes/id/:id", (req, res) => {
+  let id = req.params.id;
+  id = parseInt (id);
+  const pocao = pocoes.find(p => p.id === id);
+  if (pocao) {
+    res.status(200).json(pocao);
+  } else {
+    res.status(404).json({
+      "error": "poção não encontrada com esse id"
+    });
+  };
+});
+
 app.listen(serverPort, () => {
     console.log(`servidor funcionando e inicializando em http://localhost:${serverPort}`)
-})
+});

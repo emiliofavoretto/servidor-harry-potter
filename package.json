@@ -5,14 +5,24 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon"
+    "dev": "nodemon",
+    "start": "node server.js"
   },
-  "keywords": [],
+  "keywords": ["Harry potter", "javascript", "node", "amods"],
   "author": "Emílio",
   "license": "MIT",
-  "description": "",
   "dependencies": {
     "express": "^5.1.0",
+    "i": "^0.3.7",
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emiliofavoretto/servidor-harry-potter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emiliofavoretto/servidor-harry-potter/issues"
+  },
+  "homepage": "https://github.com/emiliofavoretto/servidor-harry-potter#readme",
+  "description": ""
 }
